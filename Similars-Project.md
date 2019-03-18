@@ -1,0 +1,4 @@
+- [gobuffalo](https://gobuffalo.io/): Web Development eco-system
+- [go-swagger](https://goswagger.io/): OpenAPI implementation on Go
+- [go-bootstrap](http://go-bootstrap.io/): Generates a lean and mean Go web project.
+- [qiangxue/golang-restful-starter-kit](github.com/qiangxue/golang-restful-starter-kit): A RESTful application boilerplate in Go (golang) taking best practices and utilizing best available packages and tools
