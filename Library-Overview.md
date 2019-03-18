@@ -1,0 +1,11 @@
+- [urfave/cli](https://github.com/urfave/cli): A simple, fast, and fun package for building command line apps in Go
+- [labstack/echo](https://github.com/labstack/echo): High performance, minimalist Go web framework
+- [kelseyhightower/envconfig](https://github.com/kelseyhightower/envconfig): Managing configuration data from environment variables
+- [stretchr/testify](https://github.com/stretchr/testify): A toolkit with common assertions and mocks that plays nicely with the standard library
+- [uber-go/dig](https://github.com/uber-go/dig): A reflection based dependency injection toolkit for Go.
+- [lib/pq](https://github.com/lib/pq): Pure Go Postgres driver for database/sql
+- [Masterminds/squirrel](https://github.com/Masterminds/squirrel): Fluent SQL generation for golang
+- [DATA-DOG/go-sqlmock](https://github.com/DATA-DOG/go-sqlmock): Sql mock driver for golang to test database interactions
+- [golang/mock](https://github.com/golang/mock): A mocking framework for the Go programming language.
+- [olekukonko/tablewriter](https://github.com/olekukonko/tablewriter): ASCII table in golang
+- [go-playground/validator](https://github.com/go-playground/validator):Go Struct and Field validation, including Cross Field, Cross Struct, Map, Slice and Array diving
